@@ -14,6 +14,8 @@ Each skill now ships as a folder with:
 
 ## Design Skills
 
+- [RedesignPDF](https://redesignpdf.com/beautify-pdf) - Browser-based AI PDF visual editor for restyling plain or cluttered PDFs into clean layouts.
+
 <table>
   <tr>
     <td align="center" width="33%" valign="top">
