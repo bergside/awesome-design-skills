@@ -203,6 +203,12 @@
     "skillPath": "skills/neumorphism/SKILL.md",
     "designPath": "skills/neumorphism/DESIGN.md"
   },
+  "overprint": {
+    "slug": "overprint",
+    "name": "Overprint",
+    "skillPath": "skills/overprint/SKILL.md",
+    "designPath": "skills/overprint/DESIGN.md"
+  },
   "pacman": {
     "slug": "pacman",
     "name": "Pacman",
