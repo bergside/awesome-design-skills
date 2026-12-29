@@ -5,11 +5,29 @@
     "skillPath": "skills/agentic/SKILL.md",
     "designPath": "skills/agentic/DESIGN.md"
   },
+  "ant": {
+    "slug": "ant",
+    "name": "Ant",
+    "skillPath": "skills/ant/SKILL.md",
+    "designPath": "skills/ant/DESIGN.md"
+  },
   "artistic": {
     "slug": "artistic",
     "name": "Artistic",
     "skillPath": "skills/artistic/SKILL.md",
     "designPath": "skills/artistic/DESIGN.md"
+  },
+  "basic": {
+    "slug": "basic",
+    "name": "Basic",
+    "skillPath": "skills/basic/SKILL.md",
+    "designPath": "skills/basic/DESIGN.md"
+  },
+  "bento": {
+    "slug": "bento",
+    "name": "Bento",
+    "skillPath": "skills/bento/SKILL.md",
+    "designPath": "skills/bento/DESIGN.md"
   },
   "bold": {
     "slug": "bold",
@@ -29,6 +47,12 @@
     "skillPath": "skills/cafe/SKILL.md",
     "designPath": "skills/cafe/DESIGN.md"
   },
+  "claude": {
+    "slug": "claude",
+    "name": "Claude",
+    "skillPath": "skills/claude/SKILL.md",
+    "designPath": "skills/claude/DESIGN.md"
+  },
   "claymorphism": {
     "slug": "claymorphism",
     "name": "Claymorphism",
@@ -40,6 +64,12 @@
     "name": "Clean",
     "skillPath": "skills/clean/SKILL.md",
     "designPath": "skills/clean/DESIGN.md"
+  },
+  "codex": {
+    "slug": "codex",
+    "name": "Codex",
+    "skillPath": "skills/codex/SKILL.md",
+    "designPath": "skills/codex/DESIGN.md"
   },
   "colorful": {
     "slug": "colorful",
@@ -95,23 +125,11 @@
     "skillPath": "skills/editorial/SKILL.md",
     "designPath": "skills/editorial/DESIGN.md"
   },
-  "square": {
-    "slug": "square",
-    "name": "Square",
-    "skillPath": "skills/square/SKILL.md",
-    "designPath": "skills/square/DESIGN.md"
-  },
-  "pulse": {
-    "slug": "pulse",
-    "name": "Pulse",
-    "skillPath": "skills/pulse/SKILL.md",
-    "designPath": "skills/pulse/DESIGN.md"
-  },
-  "stitch": {
-    "slug": "stitch",
-    "name": "Stitch",
-    "skillPath": "skills/stitch/SKILL.md",
-    "designPath": "skills/stitch/DESIGN.md"
+  "enterprise": {
+    "slug": "enterprise",
+    "name": "Enterprise",
+    "skillPath": "skills/enterprise/SKILL.md",
+    "designPath": "skills/enterprise/DESIGN.md"
   },
   "expressive": {
     "slug": "expressive",
@@ -124,6 +142,12 @@
     "name": "Fantasy",
     "skillPath": "skills/fantasy/SKILL.md",
     "designPath": "skills/fantasy/DESIGN.md"
+  },
+  "fiction": {
+    "slug": "fiction",
+    "name": "Fiction",
+    "skillPath": "skills/fiction/SKILL.md",
+    "designPath": "skills/fiction/DESIGN.md"
   },
   "flat": {
     "slug": "flat",
@@ -143,6 +167,12 @@
     "skillPath": "skills/futuristic/SKILL.md",
     "designPath": "skills/futuristic/DESIGN.md"
   },
+  "geometric": {
+    "slug": "geometric",
+    "name": "Geometric",
+    "skillPath": "skills/geometric/SKILL.md",
+    "designPath": "skills/geometric/DESIGN.md"
+  },
   "glassmorphism": {
     "slug": "glassmorphism",
     "name": "Glassmorphism",
@@ -155,17 +185,41 @@
     "skillPath": "skills/gradient/SKILL.md",
     "designPath": "skills/gradient/DESIGN.md"
   },
-  "power": {
-    "slug": "power",
-    "name": "Power",
-    "skillPath": "skills/power/SKILL.md",
-    "designPath": "skills/power/DESIGN.md"
+  "immersive": {
+    "slug": "immersive",
+    "name": "Immersive",
+    "skillPath": "skills/immersive/SKILL.md",
+    "designPath": "skills/immersive/DESIGN.md"
+  },
+  "impeccable": {
+    "slug": "impeccable",
+    "name": "Impeccable",
+    "skillPath": "skills/impeccable/SKILL.md",
+    "designPath": "skills/impeccable/DESIGN.md"
+  },
+  "levels": {
+    "slug": "levels",
+    "name": "Levels",
+    "skillPath": "skills/levels/SKILL.md",
+    "designPath": "skills/levels/DESIGN.md"
+  },
+  "lingo": {
+    "slug": "lingo",
+    "name": "Lingo",
+    "skillPath": "skills/lingo/SKILL.md",
+    "designPath": "skills/lingo/DESIGN.md"
   },
   "material": {
     "slug": "material",
     "name": "Material",
     "skillPath": "skills/material/SKILL.md",
     "designPath": "skills/material/DESIGN.md"
+  },
+  "matrix": {
+    "slug": "matrix",
+    "name": "Matrix",
+    "skillPath": "skills/matrix/SKILL.md",
+    "designPath": "skills/matrix/DESIGN.md"
   },
   "minimal": {
     "slug": "minimal",
@@ -221,6 +275,12 @@
     "skillPath": "skills/perspective/SKILL.md",
     "designPath": "skills/perspective/DESIGN.md"
   },
+  "power": {
+    "slug": "power",
+    "name": "Power",
+    "skillPath": "skills/power/SKILL.md",
+    "designPath": "skills/power/DESIGN.md"
+  },
   "premium": {
     "slug": "premium",
     "name": "Premium",
@@ -233,11 +293,11 @@
     "skillPath": "skills/professional/SKILL.md",
     "designPath": "skills/professional/DESIGN.md"
   },
-  "basic": {
-    "slug": "basic",
-    "name": "Basic",
-    "skillPath": "skills/basic/SKILL.md",
-    "designPath": "skills/basic/DESIGN.md"
+  "pulse": {
+    "slug": "pulse",
+    "name": "Pulse",
+    "skillPath": "skills/pulse/SKILL.md",
+    "designPath": "skills/pulse/DESIGN.md"
   },
   "refined": {
     "slug": "refined",
@@ -251,17 +311,41 @@
     "skillPath": "skills/retro/SKILL.md",
     "designPath": "skills/retro/DESIGN.md"
   },
+  "riso": {
+    "slug": "riso",
+    "name": "Riso",
+    "skillPath": "skills/riso/SKILL.md",
+    "designPath": "skills/riso/DESIGN.md"
+  },
+  "roku": {
+    "slug": "roku",
+    "name": "Roku",
+    "skillPath": "skills/roku/SKILL.md",
+    "designPath": "skills/roku/DESIGN.md"
+  },
+  "rollui-editorial-remix": {
+    "slug": "rollui-editorial-remix",
+    "name": "RollUI Editorial Remix",
+    "skillPath": "skills/rollui-editorial-remix/SKILL.md",
+    "designPath": "skills/rollui-editorial-remix/DESIGN.md"
+  },
+  "sega": {
+    "slug": "sega",
+    "name": "Sega",
+    "skillPath": "skills/sega/SKILL.md",
+    "designPath": "skills/sega/DESIGN.md"
+  },
   "shadcn": {
     "slug": "shadcn",
     "name": "Shadcn",
     "skillPath": "skills/shadcn/SKILL.md",
     "designPath": "skills/shadcn/DESIGN.md"
   },
-  "geometric": {
-    "slug": "geometric",
-    "name": "Geometric",
-    "skillPath": "skills/geometric/SKILL.md",
-    "designPath": "skills/geometric/DESIGN.md"
+  "sketch": {
+    "slug": "sketch",
+    "name": "Sketch",
+    "skillPath": "skills/sketch/SKILL.md",
+    "designPath": "skills/sketch/DESIGN.md"
   },
   "skeumorphism": {
     "slug": "skeumorphism",
@@ -281,11 +365,29 @@
     "skillPath": "skills/spacious/SKILL.md",
     "designPath": "skills/spacious/DESIGN.md"
   },
+  "square": {
+    "slug": "square",
+    "name": "Square",
+    "skillPath": "skills/square/SKILL.md",
+    "designPath": "skills/square/DESIGN.md"
+  },
+  "stitch": {
+    "slug": "stitch",
+    "name": "Stitch",
+    "skillPath": "skills/stitch/SKILL.md",
+    "designPath": "skills/stitch/DESIGN.md"
+  },
   "storytelling": {
     "slug": "storytelling",
     "name": "Storytelling",
     "skillPath": "skills/storytelling/SKILL.md",
     "designPath": "skills/storytelling/DESIGN.md"
+  },
+  "terracotta": {
+    "slug": "terracotta",
+    "name": "Terracotta",
+    "skillPath": "skills/terracotta/SKILL.md",
+    "designPath": "skills/terracotta/DESIGN.md"
   },
   "tetris": {
     "slug": "tetris",
@@ -304,101 +406,5 @@
     "name": "Vintage",
     "skillPath": "skills/vintage/SKILL.md",
     "designPath": "skills/vintage/DESIGN.md"
-  },
-  "levels": {
-    "slug": "levels",
-    "name": "Levels",
-    "skillPath": "skills/levels/SKILL.md",
-    "designPath": "skills/levels/DESIGN.md"
-  },
-  "bento": {
-    "slug": "bento",
-    "name": "Bento",
-    "skillPath": "skills/bento/SKILL.md",
-    "designPath": "skills/bento/DESIGN.md"
-  },
-  "lingo": {
-    "slug": "lingo",
-    "name": "Lingo",
-    "skillPath": "skills/lingo/SKILL.md",
-    "designPath": "skills/lingo/DESIGN.md"
-  },
-  "enterprise": {
-    "slug": "enterprise",
-    "name": "Enterprise",
-    "skillPath": "skills/enterprise/SKILL.md",
-    "designPath": "skills/enterprise/DESIGN.md"
-  },
-  "roku": {
-    "slug": "roku",
-    "name": "Roku",
-    "skillPath": "skills/roku/SKILL.md",
-    "designPath": "skills/roku/DESIGN.md"
-  },
-  "ant": {
-    "slug": "ant",
-    "name": "Ant",
-    "skillPath": "skills/ant/SKILL.md",
-    "designPath": "skills/ant/DESIGN.md"
-  },
-  "claude": {
-    "slug": "claude",
-    "name": "Claude",
-    "skillPath": "skills/claude/SKILL.md",
-    "designPath": "skills/claude/DESIGN.md"
-  },
-  "codex": {
-    "slug": "codex",
-    "name": "Codex",
-    "skillPath": "skills/codex/SKILL.md",
-    "designPath": "skills/codex/DESIGN.md"
-  },
-  "fiction": {
-    "slug": "fiction",
-    "name": "Fiction",
-    "skillPath": "skills/fiction/SKILL.md",
-    "designPath": "skills/fiction/DESIGN.md"
-  },
-  "immersive": {
-    "slug": "immersive",
-    "name": "Immersive",
-    "skillPath": "skills/immersive/SKILL.md",
-    "designPath": "skills/immersive/DESIGN.md"
-  },
-  "impeccable": {
-    "slug": "impeccable",
-    "name": "Impeccable",
-    "skillPath": "skills/impeccable/SKILL.md",
-    "designPath": "skills/impeccable/DESIGN.md"
-  },
-  "matrix": {
-    "slug": "matrix",
-    "name": "Matrix",
-    "skillPath": "skills/matrix/SKILL.md",
-    "designPath": "skills/matrix/DESIGN.md"
-  },
-  "riso": {
-    "slug": "riso",
-    "name": "Riso",
-    "skillPath": "skills/riso/SKILL.md",
-    "designPath": "skills/riso/DESIGN.md"
-  },
-  "sega": {
-    "slug": "sega",
-    "name": "Sega",
-    "skillPath": "skills/sega/SKILL.md",
-    "designPath": "skills/sega/DESIGN.md"
-  },
-  "sketch": {
-    "slug": "sketch",
-    "name": "Sketch",
-    "skillPath": "skills/sketch/SKILL.md",
-    "designPath": "skills/sketch/DESIGN.md"
-  },
-  "terracotta": {
-    "slug": "terracotta",
-    "name": "Terracotta",
-    "skillPath": "skills/terracotta/SKILL.md",
-    "designPath": "skills/terracotta/DESIGN.md"
   }
 }
